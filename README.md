@@ -58,5 +58,9 @@ mg = mu_g(p=2000, t_r=660, gamma_g=0.7, z=z)
 ## Repository
 
 ```
-No1MLEngineer/haql-pvt (private)
+haql-lab/haql-pvt
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
